@@ -1,0 +1,50 @@
+# Text Classification with Transformer (PyTorch)
+
+## Overview
+
+This project implements a simple text classification model using PyTorch. The model classifies input text into categories such as animals, emotions, numbers, and space.
+
+## Features
+
+* Custom dataset processing and tokenization
+* Vocabulary building from scratch
+* Transformer-based model
+* Training with validation split
+* Early stopping to prevent overfitting
+* Model checkpoint saving and loading
+* Interactive CLI for real-time predictions
+
+## Project Structure
+
+* `data.py` – dataset processing and preprocessing
+* `model.py` – Transformer model implementation
+* `train.py` – training + validation + early stopping
+* `predict.py` – load model and run predictions
+
+## How to Run
+
+### Train the model
+
+```
+python train.py
+```
+
+### Run predictions
+
+```
+python predict.py
+```
+
+## Example
+
+```
+Enter text: What sound does a cat make?
+Prediction: animals
+```
+
+## Future Improvements
+
+* Add better tokenizer (e.g. subword/BPE)
+* Handle unknown tokens more effectively
+* Expand dataset for better generalization
+* Deploy as a web app
